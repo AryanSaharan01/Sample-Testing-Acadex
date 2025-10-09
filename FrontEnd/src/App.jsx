@@ -137,11 +137,11 @@ function App() {
   return (
     <ErrorBoundary>
       <ThemeProvider>
-        <Router>
-          <AuthProvider>
+        <AuthProvider>
+          <Router>
             <AppRoutes />
-          </AuthProvider>
-        </Router>
+          </Router>
+        </AuthProvider>
       </ThemeProvider>
     </ErrorBoundary>
   );
